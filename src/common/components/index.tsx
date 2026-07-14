@@ -1,0 +1,5 @@
+export {PageNotFound} from './PageNotFound/PageNotFound'
+export {Header} from './Header/Header'
+export {MovieCard} from './MovieCard/MovieCard'
+export {FavoriteButton} from './FavoriteButton/FavoriteButton'
+export {Footer} from './Footer/Footer'
